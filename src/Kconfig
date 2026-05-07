@@ -1,0 +1,4 @@
+config ZMK_FEEDBACK_COMMON
+    bool "Shared feedback GPIO callbacks"
+    default n
+    depends on GPIO

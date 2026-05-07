@@ -1,0 +1,1 @@
+target_sources_ifdef(CONFIG_ZMK_FEEDBACK_COMMON app PRIVATE feedback_gpio.c)
